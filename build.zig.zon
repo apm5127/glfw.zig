@@ -11,8 +11,8 @@
             .hash = "toolbox-2.3.2-zig.0.18-kRAu4PKaAACPXUFwTgujKaTG8NIDu1OP_bmMgJnWusX1",
         },
         .wayland_zig = .{
-            .url = "git+https://github.com/tiawl/wayland.zig?ref=wayland-protocols-1.50#b1b49590a37b27aa2b036523aaebde54d5325cdd",
-            .hash = "wayland_zig-1.0.0-JmY-jxN7CgCDjeP2m_bHtGSStbjtT1ocd8jiL5-5dZmD",
+            .url = "git+https://github.com/tiawl/wayland.zig.git#71ff33c0360ec52e741fa5caca6bb06bd29c2d48",
+            .hash = "wayland_zig-1.0.0-JmY-jxd7CgCP9BXBoYfqVI3iYP_1BKtq35WyQ_zxbBsM",
             .lazy = true,
         },
         .X11_zig = .{
