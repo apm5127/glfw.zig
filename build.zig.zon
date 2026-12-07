@@ -7,8 +7,8 @@
             .hash = "N-V-__8AACdFSgBQD7teB9tbCMkV6CbZOAg67Mu3sMAakG0G",
         },
         .toolbox = .{
-            .url = "git+https://github.com/tiawl/toolbox?ref=2.3.1#b91fef3ad72b3a2d2ad8a6eceba00c5d1701d2a6",
-            .hash = "toolbox-2.3.1-kRAu4OOaAAA15_4GKy9PeeZXvdc3s0JQnwUz3cpQe2u9",
+            .url = "git+https://github.com/apm5127/toolbox?ref=zig-0.18#41b645e5e98faa1541f2f2711de0033d55683a4d",
+            .hash = "toolbox-2.3.2-zig.0.18-kRAu4PKaAACPXUFwTgujKaTG8NIDu1OP_bmMgJnWusX1",
         },
         .wayland_zig = .{
             .url = "git+https://github.com/tiawl/wayland.zig?ref=wayland-protocols-1.50#b1b49590a37b27aa2b036523aaebde54d5325cdd",
@@ -16,8 +16,8 @@
             .lazy = true,
         },
         .X11_zig = .{
-            .url = "git+https://github.com/tiawl/x11.zig.git#48ad0819435ad6e87b6754694e9b4dcf24af2abb",
-            .hash = "X11_zig-1.0.0-UuAzbIH9wQBmykX6zda8JGzvm5Fv8keiCrfdtSOzkKFb",
+            .url = "git+https://github.com/apm5127/x11.zig?ref=zig-0.18#f75ea1994f48d22acab757f05fbd011ecd99e938",
+            .hash = "X11_zig-1.0.0-UuAzbJP9wQDbQMx67kVO1gfQVgKQ25p4rGUlguQa2I6f",
             .lazy = true,
         },
         .vulkan_zig = .{
