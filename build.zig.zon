@@ -11,8 +11,8 @@
             .hash = "toolbox-2.3.2-zig.0.18-kRAu4PKaAACPXUFwTgujKaTG8NIDu1OP_bmMgJnWusX1",
         },
         .wayland_zig = .{
-            .url = "git+https://github.com/apm5127/wayland.zig?ref=zig-0.18#878784f06343409a38a0ac4ab739f46a285cfaf7",
-            .hash = "wayland_zig-1.0.0-JmY-jyd7CgCO_t5LoMjCgLgJVYJgxBdWxtd1tYaz5faV",
+            .url = "git+https://github.com/apm5127/wayland.zig?ref=zig-0.18#adc587c6ac567f36534cf862738962b0a31659f2",
+            .hash = "wayland_zig-1.0.0-JmY-j_B7CgDSTSmKfLC9sgnnu-WbLlHxsWbzURx5BfRa",
             .lazy = true,
         },
         .X11_zig = .{
