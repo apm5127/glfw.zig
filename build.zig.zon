@@ -16,8 +16,8 @@
             .lazy = true,
         },
         .X11_zig = .{
-            .url = "git+https://github.com/tiawl/X11.zig?ref=libX11-1.8.14#d3b990c46df844e441e8d03b371263d601421c54",
-            .hash = "X11_zig-1.0.0-UuAzbH39wQCn0iCQk7tSjmCv4A8R5D81kXNX19RYcRZ0",
+            .url = "git+https://github.com/tiawl/x11.zig.git#48ad0819435ad6e87b6754694e9b4dcf24af2abb",
+            .hash = "X11_zig-1.0.0-UuAzbIH9wQBmykX6zda8JGzvm5Fv8keiCrfdtSOzkKFb",
             .lazy = true,
         },
         .vulkan_zig = .{
